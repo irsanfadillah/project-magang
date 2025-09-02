@@ -1,0 +1,96 @@
+nav{
+    background-color:rgb(255, 250, 255);
+    padding: 10px;
+}
+
+li{
+    font-family: serif;
+    font-size: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+nav ul li{
+    margin-right: 30px;
+    cursor: pointer;
+}
+
+nav ul li img{
+    height: 18px;
+    width: 20px;
+    vertical-align: middle;
+}
+
+li .logo{
+    width: 30px;
+    height: 20px;
+}
+
+.atas{
+    background-color: rgb(240, 240, 240);
+    height: 300px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+
+p{
+    font-size: 30px;
+    display: flex;
+    margin: 0 0 20px;   
+    line-height: 1.4;
+    justify-content: center;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+h1{
+    font-size: 55px;
+    font-weight: 600px;
+    margin: 0 0 1px;
+    line-height: 1.1;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+button{
+    background-color: rgb(58, 58, 255);
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 15px;
+    color: white;
+    border-radius: 20px;
+    display: inline-block;
+    cursor: pointer;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.shop{
+    background-color:transparent;
+    color: blue;
+    border: 1px solid blue;
+}
+ 
+.built{
+    font-size: 20px;
+    background: linear-gradient(90deg, #007aff, #af52de, #ff2d55, #ff9500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
