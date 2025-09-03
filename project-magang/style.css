@@ -39,7 +39,7 @@ li .logo{
 }
 
 .atas{
-    background-color: rgb(240, 240, 240);
+    background-color: rgb(245, 245, 247);
     height: 300px;
     width: auto;
     display: flex;
@@ -47,7 +47,8 @@ li .logo{
     justify-content: center;
     align-items: center;
     text-align: center;
-    gap: 15px;
+    gap: -5px;
+    
 }
 
 
@@ -92,5 +93,18 @@ button{
     font-size: 20px;
     background: linear-gradient(90deg, #007aff, #af52de, #ff2d55, #ff9500);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+.iphone{
+    width: 700px;
+    height: auto;
+    margin-top: -1px;
+}
+
+.iphong{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(245, 245, 247);
 }
